@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1528">
+<title>AM PREM Fayyllz</title>
+<style>
+:root{--ink:#14243a;--muted:#53677e;--glass:rgba(225,242,255,.78);--line:rgba(255,255,255,.72);--blue:#73d6ff;--deep:#122a4b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 15% 15%,#8de3ff 0,transparent 35%),radial-gradient(ellipse at 85% 30%,#a5baff 0,transparent 35%),linear-gradient(145deg,#0d1830,#24496b 55%,#9bcde5);min-height:100vh;padding:18px 12px 100px}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(120deg,transparent 35%,rgba(255,255,255,.1),transparent 65%);opacity:.8}
+.app{max-width:720px;margin:auto;position:relative}.glass{background:var(--glass);border:1px solid var(--line);box-shadow:0 12px 32px #07152b2a,inset 0 1px 0 #ffffffa6;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-radius:24px}
+header{display:flex;align-items:center;justify-content:space-between;padding:15px 18px;margin-bottom:16px;background:linear-gradient(110deg,rgba(237,249,255,.9),rgba(165,210,255,.65))}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:48px;height:48px;border-radius:15px;display:grid;place-items:center;color:#eafaff;background:linear-gradient(145deg,#112844,#4b8eaf);font-weight:900;box-shadow:inset 0 0 0 2px #ffffff8a}.brand h1{font-size:19px;margin:0;letter-spacing:-.5px}.brand small{display:block;font-size:10px;letter-spacing:2px;color:#36516a;margin-top:4px}.avatar{border-radius:50%;width:42px;height:42px;background:linear-gradient(140deg,#152e50,#77d5fa);border:2px solid #fff;display:grid;place-items:center;font-weight:800}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:16px}.stat{padding:16px}.eyebrow{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#4b6279;font-weight:800}.stat strong{display:block;font-size:25px;letter-spacing:-1px;margin:12px 0 6px}.pill{display:inline-block;border-radius:99px;background:#f3faffb8;border:1px solid #fff;padding:5px 10px;font-size:10px;font-weight:800;letter-spacing:.5px}
+.steps{display:flex;gap:8px;padding:10px;margin-bottom:16px}.step{flex:1;text-align:center;padding:10px 5px;border-radius:14px;background:#ffffff80;font-size:11px;font-weight:800}.step b{display:inline-grid;place-items:center;background:#d6edff;border-radius:7px;width:23px;height:23px;margin-right:5px}
+.panel{padding:19px;margin-bottom:16px}.panel-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}.panel h2{font-size:21px;margin:0;letter-spacing:-.7px}.panel p{font-size:14px;line-height:1.55;color:#344d66;margin:10px 0 16px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.chip{flex:1;min-width:130px;text-align:center;background:#eaf6ffad;border:1px solid #fff;border-radius:13px;padding:11px 8px;font-size:11px;font-weight:800}
+label{display:block;font-size:10px;letter-spacing:1.7px;font-weight:800;color:#496078;margin:12px 0 8px}input{width:100%;border:1px solid #fff;background:#f5fbffce;border-radius:14px;padding:15px;font-size:15px;color:#14243a;outline:none}input:focus{box-shadow:0 0 0 3px #75d8ff66}
+.btn{width:100%;border:1px solid #fff;border-radius:15px;padding:14px 16px;background:linear-gradient(100deg,#dff4ff,#75d8ff);color:#142b45;font-weight:900;font-size:13px;cursor:pointer;margin-top:10px;box-shadow:0 5px 14px #2d709222}.btn:active{transform:scale(.99)}.btn.secondary{background:#eef8ffad}.btnrow{display:grid;grid-template-columns:1fr 1fr;gap:8px}.notice{display:none;padding:12px;border-radius:12px;background:#e4f7e9;border:1px solid #fff;color:#22543a;font-size:13px;margin-top:12px}.notice.show{display:block}
+.inbox{min-height:72px;border-radius:14px;background:#f2f9ff9c;border:1px dashed #8baec7;padding:12px;font-size:13px;color:#456078}.nav{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);width:min(700px,calc(100% - 24px));display:flex;justify-content:space-around;padding:9px;border-radius:22px;background:rgba(219,242,255,.92);border:1px solid #fff;box-shadow:0 10px 30px #07152b40;backdrop-filter:blur(16px)}.nav button{border:0;background:transparent;color:#304c66;font-size:10px;font-weight:800;padding:8px 10px;cursor:pointer;border-radius:12px}.nav button.active{background:#c2e9ff}.nav span{display:block;font-size:18px;margin-bottom:3px}
+footer{text-align:center;font-size:10px;color:#d7efff;letter-spacing:1px;margin-top:18px}
+@media(max-width:420px){body{padding:10px 9px 92px}.stat{padding:13px}.stat strong{font-size:22px}.panel{padding:15px}.brand h1{font-size:17px}.steps{gap:5px}.step{font-size:9px}}
+</style></head>
+<body><main class="app">
+<header class="glass"><div class="brand"><div class="logo">AM</div><div><h1>AM PREM Fayyllz</h1><small>ALIGHT MOTION PREMIUM HUB</small></div></div><div class="avatar">FY</div></header>
+<section class="stats">
+<div class="glass stat"><div class="eyebrow">♙ User Login</div><strong id="memberCount">122</strong><span class="pill">MEMBER AKTIF</span></div>
+<div class="glass stat"><div class="eyebrow">◷ Masa Aktif Role</div><strong>Per Aktivasi</strong><span class="pill">PAKAI SALDO AKUN</span></div>
+<div class="glass stat"><div class="eyebrow">✚ Status Role</div><strong>MEMBER</strong><span class="pill">RP 2.500 / AKTIF</span></div>
+<div class="glass stat"><div class="eyebrow">⊕ Saldo Akun</div><strong>Rp10.000</strong><span class="pill">SIAP PAKAI · DEMO</span></div>
+</section>
+<div class="glass steps"><div class="step"><b>1</b> KIRIM LINK</div><div class="step"><b>2</b> VERIFIKASI</div><div class="step"><b>3</b> PREMIUM</div></div>
+<section class="glass panel" id="home">
+<div class="panel-head"><h2>Kirim magic link</h2><span class="pill">FAYYLLZ AM</span></div>
+<p>Masukkan email Alight Motion untuk simulasi pengiriman magic link. Panel ini adalah demo tampilan; belum terhubung ke layanan login atau aktivasi Premium asli.</p>
+<div class="chips"><div class="chip">✦ Creator xFayyllz</div><div class="chip">⚡ Member Rp 2.500</div><div class="chip">🎁 Bonus Login Rp 10K</div><div class="chip">🌟 Role Tanpa Saldo</div></div>
+<label for="email">EMAIL ALIGHT MOTION (GMAIL)</label><input id="email" type="email" placeholder="nama@gmail.com" autocomplete="email">
+<button class="btn" id="send">➤ SIMULASIKAN KIRIM MAGIC LINK</button><div class="notice" id="sendNotice"></div>
+</section>
+<section class="glass panel" id="temp">
+<div class="panel-head"><h2>Temp mail</h2><span class="pill">INSTANT INBOX · DEMO</span></div>
+<p>Buat alamat email contoh (random atau custom). Tidak menerima email sungguhan karena belum memakai layanan mailbox.</p>
+<div class="btnrow"><button class="btn secondary" id="random">🎲 EMAIL RANDOM</button><button class="btn secondary" id="custom">✏️ EMAIL KUSTOM</button></div>
+<label for="tempEmail">ALAMAT EMAIL DEMO</label><input id="tempEmail" placeholder="Klik tombol random atau ketik email">
+<button class="btn" id="create">✉ BUAT EMAIL RANDOM BARU</button>
+<label>INBOX</label><div class="inbox" id="inbox">Inbox masih kosong. Buat alamat demo untuk memulai.</div>
+</section>
+<section class="glass panel" id="profile"><div class="panel-head"><h2>Saldo & Role kamu</h2><span class="pill">MEMBER</span></div><p>Mode pratinjau dashboard AM PREM Fayyllz. Saldo, jumlah member, dan role di halaman ini hanya data contoh.</p><div class="chips"><div class="chip">Saldo contoh: Rp10.000</div><div class="chip">Harga aktivasi contoh: Rp2.500</div></div></section>
+<footer>AM PREM FAYYLLZ · FRONTEND DEMO · 2026</footer>
+</main>
+<nav class="nav"><button class="active" data-target="home"><span>⌂</span>home</button><button data-target="temp"><span>⇩</span>download</button><button data-target="profile"><span>⚙</span>tools</button><button data-target="profile"><span>♙</span>profile</button></nav>
+<script>
+const $=id=>document.getElementById(id);
+$("send").addEventListener("click",()=>{const e=$("email").value.trim();const n=$("sendNotice");n.className="notice show";n.textContent=e&&/^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$/.test(e)?"Demo berhasil: tombol bekerja, tetapi magic link asli tidak dikirim. Hubungkan backend resmi untuk fitur nyata.":"Masukkan alamat email yang valid terlebih dahulu."});
+const domains=["gmail.com","outlook.com","yahoo.com"];const make=()=>("fayy"+Math.random().toString(36).slice(2,8)+"@"+domains[Math.floor(Math.random()*domains.length)]);
+$("random").onclick=()=>{$("tempEmail").value=make();$("inbox").textContent="Alamat demo dibuat: "+$("tempEmail").value+" — belum tersambung ke inbox sungguhan."};
+$("create").onclick=()=>{$("tempEmail").value=make();$("inbox").textContent="Alamat demo baru: "+$("tempEmail").value+"\\nBelum ada pesan. Ini hanya simulasi lokal."};
+$("custom").onclick=()=>{$("tempEmail").focus();$("tempEmail").placeholder="Ketik alamat pilihan kamu"};
+document.querySelectorAll(".nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".nav button").forEach(x=>x.classList.remove("active"));b.classList.add("active");$(b.dataset.target).scrollIntoView({behavior:"smooth",block:"start"})});
+</script></body></html>
